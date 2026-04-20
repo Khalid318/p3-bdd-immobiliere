@@ -2,7 +2,8 @@
 
 Modélisation d'une base de données relationnelle à partir des données DVF (Demandes de Valeurs Foncières). Schéma normalisé en 5 tables, clés primaires/étrangères, dictionnaire de données complet.
 
-![Schéma relationnel](img/p3.png)
+<img width="642" height="375" alt="p3" src="https://github.com/user-attachments/assets/4d98e317-02c2-4c22-987f-d37b528d343e" />
+
 
 ## Contexte
 
